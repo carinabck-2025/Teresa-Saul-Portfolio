@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"WEBVTT%0D%0AKind:%20captions%0D%0ASource:%20Articulate%20Closed%20Captions%20Editor%0D%0ASource%20Version:%206.25.18088.0%0D%0A%0D%0A00:00:00.217%20--%3E%2000:00:04.216%0D%0AThere%20are%20a%20wide%20range%20of%20behaviors%20that%20are%20associated%20with%20sexual%20harassment,%20%0D%0A%0D%0A"}')

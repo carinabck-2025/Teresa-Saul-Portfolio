@@ -1,0 +1,55 @@
+{
+  "version": "3.98.34380.0",
+  "course_id": "6VTuXEr14gF_course_id",
+  "title": "Simple Interactions",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "OR Protocols for HCIRs"
+    },
+    {
+      "title": "Course Objectives"
+    }
+  ],
+  "slides": [
+    {
+      "id": "6E434KTdq4d",
+      "title": "Main elements of Standard Precautions",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "5teHMtGweeX",
+      "title": "Other Requirements of OSHA’s Bloodborne Pathogen Standard",
+      "scene_index": "1.2"
+    },
+    {
+      "id": "6JwGzUSL5Cf",
+      "title": "Other Requirements of OSHA’s Bloodborne Pathogen Standard",
+      "scene_index": "1.3"
+    },
+    {
+      "id": "5cF4mP6eGsR",
+      "title": "Other Requirements of OSHA’s Bloodborne Pathogen Standard",
+      "scene_index": "1.4"
+    },
+    {
+      "id": "5ppzM8ClXSb",
+      "title": "Guidelines for Hand Hygiene",
+      "scene_index": "1.5"
+    },
+    {
+      "id": "6Fqb7b8XlIh",
+      "title": "Course Objectives",
+      "scene_index": "2.1"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 740,
+    "height": 523
+  },
+  "stage": {
+    "width": 720,
+    "height": 405
+  }
+}

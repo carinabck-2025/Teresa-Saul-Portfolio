@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"WEBVTT%0D%0AKind:%20captions%0D%0ASource:%20Articulate%20Closed%20Captions%20Editor%0D%0ASource%20Version:%206.25.18088.0%0D%0A%0D%0A00:00:00.096%20--%3E%2000:00:03.104%0D%0ALet\u0027s%20pause%20the%20scenario%20and%20reflect%20on%20what%20we%20just%20hear.%0D%0A%0D%0A"}')

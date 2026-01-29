@@ -1,0 +1,245 @@
+{
+  "version": "3.98.34380.0",
+  "course_id": "6Il1V3BkAji_course_id",
+  "title": "OR Protocols for HCIRs",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "OR Protocols for HCIRs"
+    },
+    {
+      "title": "Course Objectives"
+    }
+  ],
+  "slides": [
+    {
+      "id": "6iEh4XAslMv",
+      "title": "Guidelines for Health Care Industry Representatives in the Perioperative Setting",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "5q489szPr54",
+      "title": "Medical Terminology",
+      "scene_index": "1.2"
+    },
+    {
+      "id": "5wnxdZ4EEq0",
+      "title": "Purpose of Course",
+      "scene_index": "1.3"
+    },
+    {
+      "id": "6hPksqTvwNH",
+      "title": "AORN Position Statement",
+      "scene_index": "1.4"
+    },
+    {
+      "id": "6RQGRKkmpSj",
+      "title": "AORN Position Statement",
+      "scene_index": "1.5"
+    },
+    {
+      "id": "5XPBdHn8t4u",
+      "title": "AORN Position Statement",
+      "scene_index": "1.6"
+    },
+    {
+      "id": "6dLh6WVVQH0",
+      "title": "HIPAA Privacy and Security",
+      "scene_index": "1.7"
+    },
+    {
+      "id": "6fLnJBnBHUW",
+      "title": "What is HIPAA?",
+      "scene_index": "1.8"
+    },
+    {
+      "id": "6kUJutYgOqk",
+      "title": "HIPAA Privacy Rule",
+      "scene_index": "1.9"
+    },
+    {
+      "id": "66ZodQMlhBj",
+      "title": "Permitted Use and Disclosure of PHI",
+      "scene_index": "1.10"
+    },
+    {
+      "id": "69ktxO0lFeg",
+      "title": "Incidental Use and Disclosure of PHI",
+      "scene_index": "1.11"
+    },
+    {
+      "id": "6EiKLP4Nlg4",
+      "title": "Incidental Use and Disclosure of PHI",
+      "scene_index": "1.12"
+    },
+    {
+      "id": "66MT9zdS5gj",
+      "title": "HIPAA Security Rule",
+      "scene_index": "1.13"
+    },
+    {
+      "id": "66be1zEpJge",
+      "title": "HIPAA Security Rule- Safeguards in Daily Practice",
+      "scene_index": "1.14"
+    },
+    {
+      "id": "68QqWSYv6VO",
+      "title": "HIPAA Security Rule- Safeguards in Daily Practice",
+      "scene_index": "1.15"
+    },
+    {
+      "id": "6FoJlEVpvKK",
+      "title": "OSHA Bloodborne Pathogens and Prevention of Transmissible Infections",
+      "scene_index": "1.16"
+    },
+    {
+      "id": "5aLPpZn793b",
+      "title": "What are bloodborne pathogens and other potentially infectious materials (OPIM)?",
+      "scene_index": "1.17"
+    },
+    {
+      "id": "65z3iSdw928",
+      "title": "How are bloodborne pathogens transmitted?",
+      "scene_index": "1.18"
+    },
+    {
+      "id": "6qQSsEkvgMq",
+      "title": "OSHA’s Universal Precautions",
+      "scene_index": "1.19"
+    },
+    {
+      "id": "5YZcXa4vyDr",
+      "title": "CDC’s Standard Precautions",
+      "scene_index": "1.20"
+    },
+    {
+      "id": "6E434KTdq4d",
+      "title": "Main elements of Standard Precautions",
+      "scene_index": "1.21"
+    },
+    {
+      "id": "5teHMtGweeX",
+      "title": "Other Requirements of OSHA’s Bloodborne Pathogen Standard",
+      "scene_index": "1.22"
+    },
+    {
+      "id": "6JwGzUSL5Cf",
+      "title": "Other Requirements of OSHA’s Bloodborne Pathogen Standard",
+      "scene_index": "1.23"
+    },
+    {
+      "id": "5cTN8akHJ5k",
+      "title": "Other Requirements of OSHA’s Bloodborne Pathogen Standard",
+      "scene_index": "1.24"
+    },
+    {
+      "id": "5dZ6rKjOjpf",
+      "title": "Occupational Safety",
+      "scene_index": "1.25"
+    },
+    {
+      "id": "69VBdoJamRm",
+      "title": "Radiation",
+      "scene_index": "1.26"
+    },
+    {
+      "id": "5cF4mP6eGsR",
+      "title": "Other Requirements of OSHA’s Bloodborne Pathogen Standard",
+      "scene_index": "1.27"
+    },
+    {
+      "id": "6Pc4txhXUqt",
+      "title": "Electrical Safety",
+      "scene_index": "1.28"
+    },
+    {
+      "id": "5ZjA2a9p9iU",
+      "title": "Hand Hygiene and Principles of Asepsis per AORN Guidelines",
+      "scene_index": "1.29"
+    },
+    {
+      "id": "5ppzM8ClXSb",
+      "title": "Guidelines for Hand Hygiene",
+      "scene_index": "1.30"
+    },
+    {
+      "id": "5ejPfbixk3S",
+      "title": "Guidelines for Sterile Technique",
+      "scene_index": "1.31"
+    },
+    {
+      "id": "6JgmASNrTML",
+      "title": "Practices to Reduce the Spread of Transmissible Infections",
+      "scene_index": "1.32"
+    },
+    {
+      "id": "5V7xCWcw4Up",
+      "title": "Creating and Maintaining a Sterile Field",
+      "scene_index": "1.33"
+    },
+    {
+      "id": "6dPc1ksajNJ",
+      "title": "Creating and Maintaining a Sterile Field",
+      "scene_index": "1.34"
+    },
+    {
+      "id": "6VutnM1I9uM",
+      "title": "Creating and Maintaining a Sterile Field",
+      "scene_index": "1.35"
+    },
+    {
+      "id": "6NkYjPBVFrR",
+      "title": "AdvaMed Code of Ethics on Interactions with Health Care Providers",
+      "scene_index": "1.36"
+    },
+    {
+      "id": "6UdeRL4KBmp",
+      "title": "Goal of the AdvaMed Code of Ethics",
+      "scene_index": "1.37"
+    },
+    {
+      "id": "6DU8y4bkRAY",
+      "title": "Code of Ethics",
+      "scene_index": "1.38"
+    },
+    {
+      "id": "6rOgpeubnmD",
+      "title": "Code of Ethics",
+      "scene_index": "1.39"
+    },
+    {
+      "id": "5dX6JFclTq0",
+      "title": "Code of Ethics",
+      "scene_index": "1.40"
+    },
+    {
+      "id": "5hhyKBi8RcV",
+      "title": "Code of Ethics",
+      "scene_index": "1.41"
+    },
+    {
+      "id": "5kTPYtYoyLR",
+      "title": "Code of Ethics",
+      "scene_index": "1.42"
+    },
+    {
+      "id": "6KWQlyBXmVp",
+      "title": "Medical Terminology",
+      "scene_index": "1.43"
+    },
+    {
+      "id": "6Fqb7b8XlIh",
+      "title": "Course Objectives",
+      "scene_index": "2.1"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 980,
+    "height": 500
+  },
+  "stage": {
+    "width": 720,
+    "height": 405
+  }
+}

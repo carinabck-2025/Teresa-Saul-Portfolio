@@ -1,0 +1,35 @@
+{
+  "version": "3.98.34380.0",
+  "course_id": "6VTuXEr14gF_course_id",
+  "title": "Simple Assessment",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "OR Protocols for HCIRs"
+    },
+    {
+      "title": "Course Objectives"
+    }
+  ],
+  "slides": [
+    {
+      "id": "66be1zEpJge",
+      "title": "HIPAA Security Rule- Safeguards in Daily Practice",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "6Fqb7b8XlIh",
+      "title": "Course Objectives",
+      "scene_index": "2.1"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 740,
+    "height": 523
+  },
+  "stage": {
+    "width": 720,
+    "height": 405
+  }
+}

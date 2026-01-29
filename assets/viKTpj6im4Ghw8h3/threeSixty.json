@@ -1,0 +1,758 @@
+{
+  "version": "3.98.34380.0",
+  "course_id": "6BeK1kzxjKd_course_id",
+  "title": "Sexual Harrassment for Leadership and Managers",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Introduction"
+    },
+    {
+      "title": "What is sexual harassment"
+    },
+    {
+      "title": "Types and behaviors of sexual harassment"
+    },
+    {
+      "title": "Gender, gender identity, and sexual orientation"
+    },
+    {
+      "title": "What actions can be taken to prevent or respond to sexual harassment"
+    },
+    {
+      "title": "Conclusion"
+    },
+    {
+      "title": "Assessment"
+    },
+    {
+      "title": "Leadership and Managment Training"
+    },
+    {
+      "title": "Employers Responsibility and Liability"
+    },
+    {
+      "title": "Investigation"
+    },
+    {
+      "title": "Documentation"
+    },
+    {
+      "title": "Remedial Measures"
+    },
+    {
+      "title": "Practice Scenarios"
+    }
+  ],
+  "slides": [
+    {
+      "id": "5qrQ1LjgXdS",
+      "title": "Company Video",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "6dcILUYOyHo",
+      "title": "Sexual Harassment for Employees",
+      "scene_index": "1.2"
+    },
+    {
+      "id": "6EGHipj2nFO",
+      "title": "Legal Notice",
+      "scene_index": "1.3"
+    },
+    {
+      "id": "5twSukOupAa",
+      "title": "Objectives",
+      "scene_index": "1.4"
+    },
+    {
+      "id": "5vIPv8AOWLZ",
+      "title": "How to Navigate this Course",
+      "scene_index": "1.5"
+    },
+    {
+      "id": "6Ba8cqH3yj7",
+      "title": "The Scenario",
+      "scene_index": "1.6"
+    },
+    {
+      "id": "6i5Avy5Atoj",
+      "title": "The Scenario",
+      "scene_index": "1.7"
+    },
+    {
+      "id": "5rPXLSEThmM",
+      "title": "The Scenario",
+      "scene_index": "1.8"
+    },
+    {
+      "id": "6MBQPb4a0ph",
+      "title": "The Scenario",
+      "scene_index": "1.9"
+    },
+    {
+      "id": "5oescZiMlB1",
+      "title": "Your Thoughts",
+      "scene_index": "1.10"
+    },
+    {
+      "id": "6eQAEO420bH",
+      "title": "The Scenario...",
+      "scene_index": "1.11"
+    },
+    {
+      "id": "6E1g0XSsKiK",
+      "title": "Sexual Harassment in the Workplace",
+      "scene_index": "1.12"
+    },
+    {
+      "id": "5mbv4RsBRrc",
+      "title": "Cost of Sexual Harassment",
+      "scene_index": "1.13"
+    },
+    {
+      "id": "6V9PoYVChWK",
+      "title": "Why Take this Course",
+      "scene_index": "1.14"
+    },
+    {
+      "id": "5rS2uS4ixgr",
+      "title": "Topics",
+      "scene_index": "1.15"
+    },
+    {
+      "id": "6qnOYvlKUXw",
+      "title": "What is sexual harassment",
+      "scene_index": "2.1"
+    },
+    {
+      "id": "6ifQcXoxMuq",
+      "title": "What is Sexual Harassment",
+      "scene_index": "2.2"
+    },
+    {
+      "id": "5ytCC4clPwZ",
+      "title": "Example of Sexual Harassment",
+      "scene_index": "2.3"
+    },
+    {
+      "id": "64KpbUk8lcH",
+      "title": "Scenarios",
+      "scene_index": "2.4"
+    },
+    {
+      "id": "65nfkJZNgTh",
+      "title": "What is sexual harassment wrap-up",
+      "scene_index": "2.5"
+    },
+    {
+      "id": "5wi1u2Nqk6F",
+      "title": "Types and Behaviors of Sexual Harassment",
+      "scene_index": "3.1"
+    },
+    {
+      "id": "6cBiOhepg6n",
+      "title": "Types of Sexual Harassment",
+      "scene_index": "3.2"
+    },
+    {
+      "id": "5pUAYJEAQdB",
+      "title": "Quid Pro Quo",
+      "scene_index": "3.3"
+    },
+    {
+      "id": "6CgKuOBHPaX",
+      "title": "Quid Pro Quo - Secnario",
+      "scene_index": "3.4"
+    },
+    {
+      "id": "61mKYxPDNix",
+      "title": "Quid Pro Quo - Scenario continued",
+      "scene_index": "3.5"
+    },
+    {
+      "id": "62UvSzaGixl",
+      "title": "Hostile Work Environment",
+      "scene_index": "3.6"
+    },
+    {
+      "id": "6hpL4r92q4K",
+      "title": "Hostile Work Environment - Scenario",
+      "scene_index": "3.7"
+    },
+    {
+      "id": "6XKIHnXIkfW",
+      "title": "Hostile Work Environmnet - Scenario continued",
+      "scene_index": "3.8"
+    },
+    {
+      "id": "6hBWaRhqECv",
+      "title": "Types of Sexual Harassment Activity",
+      "scene_index": "3.9"
+    },
+    {
+      "id": "5mUoTgl2RfJ",
+      "title": "Types of Sexual Harassment Activity",
+      "scene_index": "3.10"
+    },
+    {
+      "id": "6LlDPr3o7oE",
+      "title": "Behaviors of Sexual Harassment",
+      "scene_index": "3.11"
+    },
+    {
+      "id": "61tg85AyZ1s",
+      "title": "Categories of Sexual Harassment Behaviors",
+      "scene_index": "3.12"
+    },
+    {
+      "id": "5zRY7iQvVFm",
+      "title": "Activity: Types and Behaviors of Sexual Harassment",
+      "scene_index": "3.13"
+    },
+    {
+      "id": "5nQYflUWM35",
+      "title": "Scenario One",
+      "scene_index": "3.14"
+    },
+    {
+      "id": "6K3VDX6iAt9",
+      "title": "Scenario Two",
+      "scene_index": "3.15"
+    },
+    {
+      "id": "6ByX6e8hniI",
+      "title": "Scenario Three",
+      "scene_index": "3.16"
+    },
+    {
+      "id": "5jNzfxD0Bd0",
+      "title": "Scenario Four",
+      "scene_index": "3.17"
+    },
+    {
+      "id": "61NOPg5Ca18",
+      "title": "Scenario Reflection",
+      "scene_index": "3.18"
+    },
+    {
+      "id": "5XE1AJK8XhF",
+      "title": "Reflection Question",
+      "scene_index": "3.19"
+    },
+    {
+      "id": "6MJnFULtxF6",
+      "title": "Types and Behaviors of Sexual Harassment Wrap-up",
+      "scene_index": "3.20"
+    },
+    {
+      "id": "5rPLy793T0d",
+      "title": "Gender Identity, Gender Expression, and Sexual Orientation",
+      "scene_index": "4.1"
+    },
+    {
+      "id": "5pRJ0SEuqF8",
+      "title": "What is Sexual Harassment",
+      "scene_index": "4.2"
+    },
+    {
+      "id": "6d5UGyABZRQ",
+      "title": "Reality Check",
+      "scene_index": "4.3"
+    },
+    {
+      "id": "6OIdKmdlSNa",
+      "title": "Gender Identity",
+      "scene_index": "4.4"
+    },
+    {
+      "id": "6rKrlNQSiuW",
+      "title": "Beth",
+      "scene_index": "4.5"
+    },
+    {
+      "id": "6jgpYME0KYY",
+      "title": "Gender Expression",
+      "scene_index": "4.6"
+    },
+    {
+      "id": "6mzJ4nBqZkL",
+      "title": "Sexual Orientation",
+      "scene_index": "4.7"
+    },
+    {
+      "id": "5lWWdsk5yab",
+      "title": "Brianne",
+      "scene_index": "4.8"
+    },
+    {
+      "id": "6YLuSS7KmDx",
+      "title": "Emily and Michael",
+      "scene_index": "4.9"
+    },
+    {
+      "id": "6pePkSshHf8",
+      "title": "Activity: Additional Forms of Sexual Harassment",
+      "scene_index": "4.10"
+    },
+    {
+      "id": "6PeYHMIXUTl",
+      "title": "LGBT",
+      "scene_index": "4.11"
+    },
+    {
+      "id": "6BPX28UNcxh",
+      "title": "Scenario One",
+      "scene_index": "4.12"
+    },
+    {
+      "id": "6hjQMfHGcav",
+      "title": "Scenario Two",
+      "scene_index": "4.13"
+    },
+    {
+      "id": "6kjfqXPJaqH",
+      "title": "Scenario Three",
+      "scene_index": "4.14"
+    },
+    {
+      "id": "6VevIrWfvks",
+      "title": "Gender Identity, Gender Expression, Sexual Orientation Wrap-up",
+      "scene_index": "4.15"
+    },
+    {
+      "id": "6f8kybmp12Y",
+      "title": "What Actions can be taken to prevent or respond to sexual harassment",
+      "scene_index": "5.1"
+    },
+    {
+      "id": "6Wb9w6c5tVQ",
+      "title": "The law",
+      "scene_index": "5.2"
+    },
+    {
+      "id": "6o8A3WdH3Jr",
+      "title": "Taking action - employee",
+      "scene_index": "5.3"
+    },
+    {
+      "id": "5hQuBAxFaMm",
+      "title": "Retaliation",
+      "scene_index": "5.4"
+    },
+    {
+      "id": "6nsdCwOK52O",
+      "title": "Taking action - employee",
+      "scene_index": "5.5"
+    },
+    {
+      "id": "6KQIkH1n5uh",
+      "title": "Witness",
+      "scene_index": "5.6"
+    },
+    {
+      "id": "6WAD2tD9qrm",
+      "title": "What should you do",
+      "scene_index": "5.7"
+    },
+    {
+      "id": "6VJ3ZXjGdca",
+      "title": "What should you do",
+      "scene_index": "5.8"
+    },
+    {
+      "id": "6lhYUw72YLt",
+      "title": "What should you do",
+      "scene_index": "5.9"
+    },
+    {
+      "id": "5k2EBqvKr8Y",
+      "title": "What should you do",
+      "scene_index": "5.10"
+    },
+    {
+      "id": "6PJsc6HL0ls",
+      "title": "Activity",
+      "scene_index": "5.11"
+    },
+    {
+      "id": "5ilKHvMwyVg",
+      "title": "Scenario One",
+      "scene_index": "5.12"
+    },
+    {
+      "id": "5zkOmzMcoVJ",
+      "title": "Scenario Two",
+      "scene_index": "5.13"
+    },
+    {
+      "id": "67LHoVgwX9F",
+      "title": "Scenario Three",
+      "scene_index": "5.14"
+    },
+    {
+      "id": "5iVd9AQJZyJ",
+      "title": "What Actions can be taken to prevent or respond to sexual harassment wrap-up",
+      "scene_index": "5.15"
+    },
+    {
+      "id": "5wS66TwDNVF",
+      "title": "Conclusion",
+      "scene_index": "6.1"
+    },
+    {
+      "id": "6BNtI5JjoaY",
+      "title": "Conclusion",
+      "scene_index": "6.2"
+    },
+    {
+      "id": "5m0NzwJRTcQ",
+      "title": "Assessment",
+      "scene_index": "7.1"
+    },
+    {
+      "id": "5ilGQAbDLjB",
+      "title": "Thank You",
+      "scene_index": "7.2"
+    },
+    {
+      "id": "6hUmnPbdwdL",
+      "title": "Leadership and Management Responsibilities",
+      "scene_index": "8.1"
+    },
+    {
+      "id": "69gMURH8KVg",
+      "title": "Manager Introduction",
+      "scene_index": "8.2"
+    },
+    {
+      "id": "6lpMORCWZUb",
+      "title": "Scenario Reflection",
+      "scene_index": "8.3"
+    },
+    {
+      "id": "6Riih6Je9g3",
+      "title": "Your Thoughts",
+      "scene_index": "8.4"
+    },
+    {
+      "id": "5WKa3XtPS5B",
+      "title": "Scenario Reflection",
+      "scene_index": "8.5"
+    },
+    {
+      "id": "5xf2CyFqrF3",
+      "title": "Your Thoughts",
+      "scene_index": "8.6"
+    },
+    {
+      "id": "6JvB2xxqFTo",
+      "title": "Scenario Reflection",
+      "scene_index": "8.7"
+    },
+    {
+      "id": "5qaiZSA3mxR",
+      "title": "Your Thoughts",
+      "scene_index": "8.8"
+    },
+    {
+      "id": "6jPkUBZsCrz",
+      "title": "Scenario Reflection",
+      "scene_index": "8.9"
+    },
+    {
+      "id": "5XCWy0nqBHo",
+      "title": "Your Thoughts",
+      "scene_index": "8.10"
+    },
+    {
+      "id": "5ub9hnIg0j9",
+      "title": "Taking action - employer",
+      "scene_index": "8.11"
+    },
+    {
+      "id": "6WCG870M7Kq",
+      "title": "Taking action - employer",
+      "scene_index": "8.12"
+    },
+    {
+      "id": "66SE18ma3wX",
+      "title": "Employer Responsibility and Liability",
+      "scene_index": "9.1"
+    },
+    {
+      "id": "6fakP1paGGg",
+      "title": "When does harassment violate federal law?",
+      "scene_index": "9.2"
+    },
+    {
+      "id": "5ksflrcBOmV",
+      "title": "Legal responsibilities",
+      "scene_index": "9.3"
+    },
+    {
+      "id": "6Eh8amvNVCk",
+      "title": "Harassment by a supervisor",
+      "scene_index": "9.4"
+    },
+    {
+      "id": "5wijmaNsWXk",
+      "title": "Harassment by a supervisor",
+      "scene_index": "9.5"
+    },
+    {
+      "id": "6RcnxZbQZIj",
+      "title": "Tangible Employment Activity",
+      "scene_index": "9.6"
+    },
+    {
+      "id": "5oLu1WA6Nbl",
+      "title": "Preventing Harassment",
+      "scene_index": "9.7"
+    },
+    {
+      "id": "5jh7q2EpZ0K",
+      "title": "All Reasonable Steps",
+      "scene_index": "9.8"
+    },
+    {
+      "id": "6AUGFYeWAuE",
+      "title": "All Reasonable Steps",
+      "scene_index": "9.9"
+    },
+    {
+      "id": "5hBkpbeBtbI",
+      "title": "All Reasonable Steps",
+      "scene_index": "9.10"
+    },
+    {
+      "id": "5V5BHR1Hzck",
+      "title": "What Actions can be taken to prevent or respond to sexual harassment wrap-up",
+      "scene_index": "9.11"
+    },
+    {
+      "id": "5dpyjSuwP0D",
+      "title": "Investigation",
+      "scene_index": "10.1"
+    },
+    {
+      "id": "5bpXqg69qWQ",
+      "title": "Responding to a sexual harassment complaint",
+      "scene_index": "10.2"
+    },
+    {
+      "id": "6AnETycKhW1",
+      "title": "Investigation best practices",
+      "scene_index": "10.3"
+    },
+    {
+      "id": "6UCJSnSH8uK",
+      "title": "Investigation best practices",
+      "scene_index": "10.4"
+    },
+    {
+      "id": "6OIfgjGmhcy",
+      "title": "Investigation activity",
+      "scene_index": "10.5"
+    },
+    {
+      "id": "6d50eEdZOJc",
+      "title": "Your Thoughts",
+      "scene_index": "10.6"
+    },
+    {
+      "id": "5zWYj5lxY8H",
+      "title": "Questions to ask the complainant",
+      "scene_index": "10.7"
+    },
+    {
+      "id": "62p3Lu7APcN",
+      "title": "Questions to ask the complainant",
+      "scene_index": "10.8"
+    },
+    {
+      "id": "6poX88avrOA",
+      "title": "Questions to ask the complainant",
+      "scene_index": "10.9"
+    },
+    {
+      "id": "5wDSiiTIdyt",
+      "title": "Your Thoughts",
+      "scene_index": "10.10"
+    },
+    {
+      "id": "5uaedBsEDnc",
+      "title": "Questions to ask the accused",
+      "scene_index": "10.11"
+    },
+    {
+      "id": "6EiZ2BuGPNo",
+      "title": "Your Thoughts",
+      "scene_index": "10.12"
+    },
+    {
+      "id": "6ePw6hp2KJt",
+      "title": "Questions to Ask the Witness",
+      "scene_index": "10.13"
+    },
+    {
+      "id": "6mnq6UdpkTl",
+      "title": "Questions to Ask the Witness",
+      "scene_index": "10.14"
+    },
+    {
+      "id": "6cSajvaprfd",
+      "title": "What Actions can be taken to prevent or respond to sexual harassment wrap-up",
+      "scene_index": "10.15"
+    },
+    {
+      "id": "5uusoPkoK6K",
+      "title": "Documentation",
+      "scene_index": "11.1"
+    },
+    {
+      "id": "6hJuuzkGEki",
+      "title": "Documentation",
+      "scene_index": "11.2"
+    },
+    {
+      "id": "6rYSjVDeK04",
+      "title": "Document",
+      "scene_index": "11.3"
+    },
+    {
+      "id": "61sGIPNr7kT",
+      "title": "Document",
+      "scene_index": "11.4"
+    },
+    {
+      "id": "6gd1JodvFlQ",
+      "title": "Documentation Activity",
+      "scene_index": "11.5"
+    },
+    {
+      "id": "6T7LMYXbC1g",
+      "title": "Your Thoughts",
+      "scene_index": "11.6"
+    },
+    {
+      "id": "68Ksqj6kRHI",
+      "title": "Feedback",
+      "scene_index": "11.7"
+    },
+    {
+      "id": "6ZND5TkCsyR",
+      "title": "Documentation wrap-up",
+      "scene_index": "11.8"
+    },
+    {
+      "id": "5q2j6eYpR5m",
+      "title": "Remedial Measures",
+      "scene_index": "12.1"
+    },
+    {
+      "id": "5gTP8AshWwy",
+      "title": "Remedial Measures",
+      "scene_index": "12.2"
+    },
+    {
+      "id": "6EjYxy0gv2H",
+      "title": "Remedial Measures Activity",
+      "scene_index": "12.3"
+    },
+    {
+      "id": "5g4mAc3pqfx",
+      "title": "Remedial Measures Activity",
+      "scene_index": "12.4"
+    },
+    {
+      "id": "5wp1Ivzqhrf",
+      "title": "Remedial Measures Wrap-up",
+      "scene_index": "12.5"
+    },
+    {
+      "id": "5bbbIVzRmQI",
+      "title": "Remedial Measures Wrap-up - Continued",
+      "scene_index": "12.6"
+    },
+    {
+      "id": "5rUY5ekgPKV",
+      "title": "Practice scenarios",
+      "scene_index": "13.1"
+    },
+    {
+      "id": "6M6bbBpxjCI",
+      "title": "Scenario directions",
+      "scene_index": "13.2"
+    },
+    {
+      "id": "6npvJzrpawa",
+      "title": "Scenario one - background",
+      "scene_index": "13.3"
+    },
+    {
+      "id": "6DBghMyNTdn",
+      "title": "Scenario one - awareness of an issue",
+      "scene_index": "13.4"
+    },
+    {
+      "id": "68yYGJ2VUS0",
+      "title": "Scenario one - gather information",
+      "scene_index": "13.5"
+    },
+    {
+      "id": "5dwb493J9fc",
+      "title": "Scenario one - interview the complainant ",
+      "scene_index": "13.6"
+    },
+    {
+      "id": "65PfvhtxDL5",
+      "title": "Scenario one - Interview the accused",
+      "scene_index": "13.7"
+    },
+    {
+      "id": "5o4Qk2sHCvL",
+      "title": "Scenario one - what do you do?",
+      "scene_index": "13.8"
+    },
+    {
+      "id": "6Rk3jVDvL6g",
+      "title": "Scenario One - Interview Witnesses",
+      "scene_index": "13.9"
+    },
+    {
+      "id": "5glGoWjYjid",
+      "title": "Scenario one - corrective action",
+      "scene_index": "13.10"
+    },
+    {
+      "id": "5frnvAjbX4a",
+      "title": "Scenario two - background",
+      "scene_index": "13.11"
+    },
+    {
+      "id": "6IbjsVzTlAP",
+      "title": "Scenario Two - The Harassment",
+      "scene_index": "13.12"
+    },
+    {
+      "id": "6G6oDJec3at",
+      "title": "Scenario Two - Investigation",
+      "scene_index": "13.13"
+    },
+    {
+      "id": "6djYir36cdL",
+      "title": "Scenario Two - Taking Action",
+      "scene_index": "13.14"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 980,
+    "height": 658
+  },
+  "stage": {
+    "width": 720,
+    "height": 540
+  }
+}

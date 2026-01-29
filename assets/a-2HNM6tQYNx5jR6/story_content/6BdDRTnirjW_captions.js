@@ -1,0 +1,1 @@
+window.globalProvideData('caption', '{"data":"WEBVTT%0D%0AKind:%20captions%0D%0ASource:%20Articulate%20Closed%20Captions%20Editor%0D%0ASource%20Version:%206.25.18088.0%0D%0A%0D%0A00:00:00.576%20--%3E%2000:00:06.740%0D%0ATell%20your%20coworker%20their%20behavior%20is%20offensive%20to%20you%20and%20ask%20them%20to%20stop;%20document%20the%20experience%0D%0A%0D%0A"}')
